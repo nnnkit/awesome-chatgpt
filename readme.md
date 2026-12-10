@@ -154,6 +154,7 @@
 - [Meeper](https://github.com/pas1ko/meeper) - Transcriptions, summary and more using ChatGPT and Whisper AI for meetings and any browser tab.
 - [YouTube Summary by TubeSum](https://chromewebstore.google.com/detail/tubesum/hkhihfjmjgledkdhmlohldmpnolcoabm) - Summarize YouTube videos.
 - [SwiftStyle AI](https://github.com/swiftstyleai/swiftstyleai) - An open-source Chrome extension that customizes content to match your unique style and brand voice.
+- [Carry](https://carry.md) - Automatically back up ChatGPT, Claude, Gemini, and Grok chats as Markdown to a local folder or Obsidian vault.
 
 **User scripts**
 
